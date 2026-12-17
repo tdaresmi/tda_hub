@@ -36,11 +36,11 @@
 >
 > Altı bağlantı `index.html` içinde hazırdır. Herhangi bir adresi değiştireceksen ilgili proje kartının `href` değerini güncelle.
 >
-> * TDA Asistan — https://tdaresmi.vercel.app
-> * TDA Echo — https://tda-echo.vercel.app
-> * TDA QR — https://tdaqr.vercel.app
-> * TDA Life — https://tda-life.vercel.app
-> * TDA Flow — https://tda-flow.vercel.app
-> * TDA Volt — https://tda-volt.vercel.app
+> * TDA Asistan — https://tdasistan.com.tr
+> * TDA Echo — https://echo.tdasistan.com.tr
+> * TDA QR — https://qr.tdasistan.com.tr
+> * TDA Life — https://life.tdasistan.com.tr
+> * TDA Flow — https://flow.tdasistan.com.tr
+> * TDA Volt — https://volt.tdasistan.com.tr
 >
 > “Yakında” kartları yalnızca yol haritasındaki fikirleri gösterir; henüz yayımlanmış ürün veya kesin çıkış tarihi anlamına gelmez.
